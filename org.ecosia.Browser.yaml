@@ -91,8 +91,8 @@ modules:
 
     sources:
       - type: archive
-        url: https://app-cms-repo.ecosia-browser.net/f4d3472f-762e-4aea-a1ae-5fb94d0b561d/build/156.2.8078.10/ecosiabrowser-156.2.8078.10-linux-amd64.tar.xz
-        sha256: aaaec69d21e07192aae450521e6e943648b0d475cde03246898faf11d9a39d9f
+        url: https://app-cms-repo.ecosia-browser.net/f4d3472f-762e-4aea-a1ae-5fb94d0b561d/build/160.1.8195.2/ecosiabrowser-160.1.8195.2-linux-amd64.tar.xz
+        sha256: 717ecc8bda17c12025bb180aa251ed36332aaeae99ff8b6e10c57f592e140d10
         dest: ecosia
       - type: script
         dest-filename: ecosiabrowser.sh
